@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Keevok - Современный мессенджер</title>
+    <link rel="stylesheet" href="assets/styles/style.css">
+    <link rel="stylesheet" href="assets/styles/keevok.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- ========== НАВИГАЦИЯ ========== -->
+    <nav class="nav_menu">
+        <div class="nav_logo_container">
+            <img src="/assets/images/keevok_png.jpg" alt="Keevok" class="nav_logo">
+            <a href="index.html">Keevok</a>
+        </div>
+
+        <div class="nav_buttons">
+            <a href="#download" class="nav_download_btn">
+                <i class="fas fa-download"></i> Скачать
+            </a>
+        </div>
+    </nav>
+
+    <main class="keevok_main">
+        <!-- ========== HERO СЕКЦИЯ ========== -->
+        <section class="hero_section" id="home">
+            <div class="hero_content">
+                <div class="hero_badge">
+                    <span class="badge_new">🔥 Новое</span>
+                    <span class="badge_version">Версия 2.0</span>
+                </div>
+                <h1>Keevok — общайся <br>с комфортом</h1>
+                <p>Современный мессенджер для ПК с защитой данных и удобным интерфейсом</p>
+
+                <div class="hero_buttons">
+                    <a href="#download" class="hero_btn primary">
+                        <i class="fas fa-download"></i> Скачать Keevok
+                        <span class="btn_subtitle">Бесплатно · Windows</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Слайдер с плавающими фото -->
+            <div class="floating_slider">
+                <div class="slider_track" id="sliderTrack">
+                    <!-- Фото будут добавлены через JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== СЕКЦИЯ: ВОЗМОЖНОСТИ ========== -->
+        <section class="features_section" id="features">
+            <h2>Возможности Keevok</h2>
+            <div class="features_grid">
+                <div class="feature_card">
+                    <i class="fas fa-comment-dots"></i>
+                    <h3>Личные сообщения</h3>
+                    <p>Общайся с друзьями в защищённых чатах</p>
+                </div>
+                <div class="feature_card">
+                    <i class="fas fa-users"></i>
+                    <h3>Групповые чаты</h3>
+                    <p>Создавай группы для общения с коллегами</p>
+                </div>
+                <div class="feature_card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Безопасность</h3>
+                    <p>Шифрование данных для полной конфиденциальности</p>
+                </div>
+                <div class="feature_card">
+                    <i class="fas fa-desktop"></i>
+                    <h3>ПК приложение</h3>
+                    <p>Удобное приложение для Windows</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== СЕКЦИЯ: СКАЧАТЬ ========== -->
+        <section class="download_section" id="download">
+            <div class="download_container">
+                <div class="download_content">
+                    <h2>Скачай Keevok</h2>
+                    <p>Установи приложение и начни общаться уже сегодня</p>
+
+                    <div class="download_info">
+                        <div class="download_file_info">
+                            <i class="fas fa-file-archive"></i>
+                            <div>
+                                <span class="file_name">KeevokSetup.exe</span>
+                                <span class="file_size">~ 90 MB</span>
+                            </div>
+                        </div>
+                        <div class="download_requirements">
+                            <span><i class="fas fa-check-circle"></i> Windows 10/11</span>
+                            <span><i class="fas fa-check-circle"></i> 100 MB свободного места</span>
+                            <span><i class="fas fa-check-circle"></i> Подключение к интернету</span>
+                        </div>
+                    </div>
+
+                    <!-- ✅ ГЛАВНАЯ КНОПКА СКАЧИВАНИЯ -->
+                    <a href="KeevokSetuper.exe" class="download_main_btn" id="downloadBtn">
+                        <i class="fas fa-download"></i>
+                        <div class="btn_text">
+                            <span class="btn_title">Скачать Keevok</span>
+                            <span class="btn_subtitle">Версия 2.0 для Windows</span>
+                        </div>
+                    </a>
+
+                    <div class="download_trust">
+                        <span><i class="fas fa-shield-alt"></i> Безопасная загрузка</span>
+                        <span><i class="fas fa-lock"></i> Проверено антивирусом</span>
+                    </div>
+                </div>
+
+                <div class="download_illustration">
+                    <div class="download_app_icon">
+                        <i class="fas fa-comment-dots"></i>
+                    </div>
+                    <div class="download_stats">
+                        <div class="stat_item">
+                            <span class="stat_number">10K+</span>
+                            <span class="stat_label">Скачиваний</span>
+                        </div>
+                        <div class="stat_item">
+                            <span class="stat_number">4.8</span>
+                            <span class="stat_label">⭐ Рейтинг</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== СЕКЦИЯ: КАК ЭТО РАБОТАЕТ ========== -->
+        <section class="how_it_works" id="how-it-works">
+            <div class="container">
+                <h2 class="section_title">Как начать общение</h2>
+                <p class="section_subtitle">Всего 3 простых шага</p>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step_number">1</div>
+                        <div class="step_icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <h3>Скачай приложение</h3>
+                        <p>Установи Keevok на свой компьютер</p>
+                    </div>
+                    <div class="step">
+                        <div class="step_number">2</div>
+                        <div class="step_icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <h3>Создай аккаунт</h3>
+                        <p>Зарегистрируйся и настрой профиль</p>
+                    </div>
+                    <div class="step">
+                        <div class="step_number">3</div>
+                        <div class="step_icon">
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <h3>Начинай общение</h3>
+                        <p>Добавь друзей и отправляй сообщения</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== СЕКЦИЯ: FAQ ========== -->
+        <section class="faq_section" id="faq">
+            <div class="container">
+                <h2 class="section_title">Часто задаваемые вопросы</h2>
+                <p class="section_subtitle">Ответы на популярные вопросы</p>
+                <div class="faq_items">
+                    <div class="faq_item active">
+                        <div class="faq_question" onclick="toggleFAQ(this)">
+                            <span class="faq_icon"><i class="fas fa-question-circle"></i></span>
+                            <span class="faq_text">Keevok бесплатный?</span>
+                            <span class="faq_arrow"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq_answer">
+                            <p>Да! Keevok полностью бесплатный. Никаких скрытых платежей и подписок.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq_item">
+                        <div class="faq_question" onclick="toggleFAQ(this)">
+                            <span class="faq_icon"><i class="fas fa-question-circle"></i></span>
+                            <span class="faq_text">Какие системы поддерживаются?</span>
+                            <span class="faq_arrow"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq_answer">
+                            <p>Сейчас доступна версия для Windows 10 и 11. Версии для macOS и Linux в разработке.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq_item">
+                        <div class="faq_question" onclick="toggleFAQ(this)">
+                            <span class="faq_icon"><i class="fas fa-question-circle"></i></span>
+                            <span class="faq_text">Безопасно ли мои данные?</span>
+                            <span class="faq_arrow"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq_answer">
+                            <p>Мы используем современные методы шифрования для защиты твоих данных. Все сообщения
+                                передаются по защищённому протоколу.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq_item">
+                        <div class="faq_question" onclick="toggleFAQ(this)">
+                            <span class="faq_icon"><i class="fas fa-question-circle"></i></span>
+                            <span class="faq_text">Как установить приложение?</span>
+                            <span class="faq_arrow"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq_answer">
+                            <p>Скачай установочный файл, запусти его и следуй инструкциям установщика. Процесс займёт не
+                                больше минуты.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== СЕКЦИЯ: КОНТАКТЫ ========== -->
+        <section class="contact_section" id="contact">
+            <div class="container">
+                <h2 class="section_title">Свяжитесь с нами</h2>
+                <p class="section_subtitle">Мы всегда готовы помочь!</p>
+                <div class="contact_container">
+                    <div class="contact_info">
+                        <div class="contact_item">
+                            <div class="contact_icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact_detail">
+                                <span class="contact_label">Email</span>
+                                <span class="contact_value">support@keevok.com</span>
+                            </div>
+                        </div>
+                        <div class="contact_item">
+                            <div class="contact_icon">
+                                <i class="fas fa-telegram"></i>
+                            </div>
+                            <div class="contact_detail">
+                                <span class="contact_label">Telegram</span>
+                                <span class="contact_value">@keevok_support</span>
+                            </div>
+                        </div>
+                        <div class="contact_item">
+                            <div class="contact_icon">
+                                <i class="fas fa-github"></i>
+                            </div>
+                            <div class="contact_detail">
+                                <span class="contact_label">GitHub</span>
+                                <span class="contact_value">github.com/keevok</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact_form" id="contactForm">
+                        <div class="form_group">
+                            <label for="contactName">Ваше имя</label>
+                            <input type="text" id="contactName" placeholder="Введите ваше имя" required>
+                        </div>
+                        <div class="form_group">
+                            <label for="contactEmail">Email</label>
+                            <input type="email" id="contactEmail" placeholder="Введите ваш email" required>
+                        </div>
+                        <div class="form_group">
+                            <label for="contactMessage">Сообщение</label>
+                            <textarea id="contactMessage" placeholder="Введите ваше сообщение..." rows="4"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="contact_submit">
+                            <i class="fas fa-paper-plane"></i> Скоро заработает
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer_container">
+            <div class="footer_top">
+                <div class="footer_col">
+                    <div class="footer_logo">
+                        <img src="/assets/images/keevok_png.jpg" alt="Keevok" class="footer_logo_img">
+                        <span>Keevok</span>
+                    </div>
+                    <p class="footer_desc">Современный мессенджер для общения с друзьями и коллегами.</p>
+                    <div class="footer_social">
+                        <a href="#footer"><i class="fab fa-telegram"></i></a>
+                        <a href="#footer"><i class="fab fa-vk"></i></a>
+                        <a href="#footer"><i class="fab fa-youtube"></i></a>
+                        <a href="#footer"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer_col">
+                    <h4>Продукт</h4>
+                    <ul>
+                        <li><a href="#features">Возможности</a></li>
+                        <li><a href="#download">Скачать</a></li>
+                        <li><a href="#how-it-works">Как работает</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer_col">
+                    <h4>Компания</h4>
+                    <ul>
+                        <li><a href="#contact">Контакты</a></li>
+                        <li><a href="#footer">Блог</a></li>
+                        <li><a href="#footer">Вакансии</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer_col">
+                    <h4>Помощь</h4>
+                    <ul>
+                        <li><a href="#contact">Поддержка</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_bottom" id="footer">
+                <span>&copy; 2026 Keevok. Все права защищены.</span>
+                <div class="footer_links">
+                    <a href="#footer">Политика конфиденциальности</a>
+                    <a href="#footer">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

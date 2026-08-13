@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  keevok:
+    build: .
+    container_name: keevok-site
+    ports:
+      - "80:80"
+    restart: unless-stopped
